@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Retirement Celebration – Renu Niranjan Upadhyay</title>
+<meta name="theme-color" content="#4a0f1c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Hind:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+:root{--wine:#4a0f1c;--wine2:#6b1a2b;--gold:#d4a84b;--gold2:#f0d58c;--ivory:#fbf4e6;--ink:#3a2a22;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Hind',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.6;overflow-x:hidden}
+section{padding:72px 24px;text-align:center;max-width:520px;margin:0 auto}
+h2{font-family:var(--serif);font-size:2rem;color:var(--wine);font-weight:700;margin-bottom:8px}
+.rule{width:64px;height:2px;background:var(--gold);margin:12px auto 24px}
+.btn{display:inline-block;font:500 1rem var(--sans);padding:13px 26px;border-radius:40px;border:1.5px solid var(--gold);
+background:var(--gold);color:var(--wine);text-decoration:none;cursor:pointer;margin:6px;transition:transform .2s}
+.btn:active{transform:scale(.96)}
+.btn.ghost{background:transparent;color:var(--wine);border-color:var(--wine)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--wine2);outline-offset:3px}
+
+/* HERO */
+.hero{max-width:none;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+background:radial-gradient(circle at 50% 30%,var(--wine2),var(--wine));color:var(--ivory);position:relative;padding-top:max(48px,env(safe-area-inset-top))}
+.dear{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--gold2);margin-bottom:18px;min-height:3.2em}
+.dear b{display:block;font-size:1.5rem;font-style:normal;color:#fff}
+.arch{position:relative;width:min(78vw,320px);aspect-ratio:3/4;border:2px solid var(--gold);border-radius:999px 999px 14px 14px;
+padding:7px;box-shadow:0 0 40px rgba(212,168,75,.25)}
+.arch-in{position:relative;width:100%;height:100%;border-radius:999px 999px 8px 8px;overflow:hidden;
+background:linear-gradient(160deg,#8a2a3f,#3a0a15)}
+.bg{position:absolute;inset:-8%;background-size:cover;background-position:center;filter:blur(5px) brightness(.55);
+animation:zoom 22s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.18)}}
+.arch-txt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.arch-txt small{letter-spacing:.14em;font-size:.8rem;color:var(--gold2)}
+.arch-txt h1{font-family:var(--serif);font-size:2.3rem;line-height:1.05;margin:10px 0;animation:rise 1.4s .2s both}
+.arch-txt p{font-size:.95rem;color:var(--gold2)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.tag{font-family:var(--serif);font-style:italic;font-size:1.25rem;margin-top:26px;color:var(--gold2);max-width:300px}
+.admit{margin-top:12px;font-size:.95rem;border:1px solid var(--gold);border-radius:30px;padding:4px 16px;color:var(--gold2)}
+.scroll{position:absolute;bottom:18px;color:var(--gold);font-size:1.4rem;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+
+/* DETAILS */
+.facts{display:grid;gap:14px;margin:20px 0}
+.fact{background:#fff;border:1px solid #ecdcb4;border-radius:18px 18px 4px 18px;padding:16px}
+.fact span{display:block;font-size:.85rem;color:var(--wine2)}
+.fact strong{font-family:var(--serif);font-size:1.5rem;color:var(--wine)}
+.host{font-family:var(--serif);font-size:1.3rem;margin-bottom:6px}
+
+/* COUNTDOWN */
+.cd-wrap{background:var(--wine);max-width:none;color:var(--ivory)}
+.cd-wrap h2{color:var(--gold2)}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:14px}
+.cd div{width:72px;padding:12px 0;border:1px solid var(--gold);border-radius:14px}
+.cd b{display:block;font:700 2rem var(--serif);color:#fff}
+.cd small{font-size:.75rem;color:var(--gold2)}
+
+/* CAROUSEL */
+.journey{max-width:none;padding-inline:0}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 10vw 20px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.slide{flex:0 0 78vw;max-width:340px;scroll-snap-align:center;background:#fff;border-radius:200px 200px 16px 16px;
+padding:8px 8px 18px;border:1.5px solid var(--gold);text-align:center}
+.slide .ph{aspect-ratio:3/4;border-radius:200px 200px 10px 10px;background:linear-gradient(160deg,#8a2a3f,#3a0a15) center/cover}
+.slide p{font-family:var(--serif);font-size:1.15rem;color:var(--wine);margin-top:12px;padding:0 10px}
+.dots{display:flex;justify-content:center;gap:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#e0cfa0;transition:.3s}
+.dots i.on{background:var(--wine);width:22px;border-radius:8px}
+
+/* WISHES */
+blockquote{font-family:var(--serif);font-size:1.4rem;font-style:italic;color:var(--wine);margin:22px 0;padding:0 8px}
+blockquote+blockquote{border-top:1px solid #ecdcb4;padding-top:22px}
+
+footer{background:var(--wine);color:var(--ivory);max-width:none;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+footer p{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--gold2);margin-bottom:20px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);background:var(--wine);color:#fff;padding:10px 20px;border-radius:30px;opacity:0;transition:.3s;pointer-events:none;z-index:9}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* scroll reveal */
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
+.js .rv.in{opacity:1;transform:none}
+.nojs{background:#fff3cd;color:#5a3b00;padding:12px 16px;text-align:center;font-size:.95rem}
+@media(prefers-reduced-motion:reduce){.bg,.scroll,.arch-txt h1{animation:none}.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<noscript><div class="nojs">Yeh invitation Chrome / Safari browser mein kholein (WhatsApp ya file preview mein nahi). Open this page in Chrome or Safari.</div></noscript>
+
+<header class="hero">
+  <div class="dear" id="dear"></div>
+  <div class="arch"><div class="arch-in">
+    <div class="bg" id="bg"></div>
+    <div class="arch-txt">
+      <small id="occasion"></small>
+      <h1 id="name"></h1>
+      <p id="role"></p>
+    </div>
+  </div></div>
+  <p class="tag" id="tagline"></p>
+  <div class="admit" id="admit" hidden></div>
+  <div class="scroll" aria-hidden="true">⌄</div>
+</header>
+
+<section class="rv">
+  <h2 id="detTitle"></h2><div class="rule"></div>
+  <p class="host" id="host"></p>
+  <div class="facts">
+    <div class="fact"><span id="lDate"></span><strong id="date"></strong></div>
+    <div class="fact"><span id="lTime"></span><strong id="time"></strong></div>
+    <div class="fact"><span id="lVenue"></span><strong id="venue"></strong></div>
+  </div>
+  <a class="btn" id="mapBtn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/GviqGoHFjA5vsfSW8">Open in Maps</a>
+  <button class="btn ghost" id="calBtn"></button>
+</section>
+
+<section class="cd-wrap rv">
+  <h2 id="cdTitle"></h2>
+  <div class="cd" id="cd" aria-live="off">
+    <div><b id="d">0</b><small id="ld"></small></div>
+    <div><b id="h">0</b><small id="lh"></small></div>
+    <div><b id="m">0</b><small id="lm"></small></div>
+    <div><b id="s">0</b><small id="ls"></small></div>
+  </div>
+</section>
+
+<section class="journey rv">
+  <h2 id="jTitle"></h2><div class="rule"></div>
+  <div class="car" id="car"></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="rv">
+  <h2 id="wTitle"></h2><div class="rule"></div>
+  <div id="wishes"></div>
+</section>
+
+<footer class="rv">
+  <section style="padding:0 0 10px">
+    <p id="closing"></p>
+    <a class="btn" id="rsvp" target="_blank" rel="noopener" href="https://wa.me/917357764003">RSVP on WhatsApp</a>
+    <button class="btn ghost" id="share" style="color:var(--ivory);border-color:var(--gold)"></button>
+    <a class="btn ghost" id="song" target="_blank" rel="noopener" style="color:var(--ivory);border-color:var(--gold)" hidden></a>
+  </section>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* =====================================================================
+   CONFIG — EDIT EVERYTHING HERE. Nothing else in the file needs changing.
+   ===================================================================== */
+const CONFIG = {
+  // ---- Honoree ----
+  name: "Renu Niranjan Upadhyay",
+  designation: "Teacher",
+  organisation: "Govt. School, Pipli Chowk",
+  years: 35,
+  tagline: "A career well served, a new chapter begins",
+
+  // ---- Host ----
+  host: "Upadhyay Family",
+
+  // ---- Event (date/time in India time; used for countdown + calendar) ----
+  eventISO: "2026-12-31T16:00:00+05:30",   // YYYY-MM-DDTHH:MM:SS+05:30
+  dateText: "31 December 2026",
+  timeText: "4:00 PM onwards",
+  durationHours: 4,                         // for the calendar entry
+  venue: "At Home, Sharda Colony, Banswara",
+
+  // ---- Links ----
+  mapsLink: "https://maps.app.goo.gl/GviqGoHFjA5vsfSW8",
+  whatsappNumber: "917357764003",           // country code + number, digits only
+  songLink: "https://www.youtube.com/results?search_query=Tujh+Mein+Rab+Dikhta+Hai+song",  // replace with your exact YouTube video link; "" hides the button
+
+  // ---- Photos: if src is "" a built-in illustration is shown. To use real photos add image URLs, relative file paths (e.g. "photo1.jpg") or base64 data.
+  //      Photo #1 is also the blurred hero background.
+  photos: [
+    { src: "", caption: "The day it all began – first day as a teacher" },
+    { src: "", caption: "Shaping young minds, year after year" },
+    { src: "", caption: "35 years of dedication, honoured with love" }
+  ],
+
+  // ---- Wishes (2–3 lines) ----
+  wishes: [
+    "You taught generations not just lessons, but how to live with honesty and kindness.",
+    "Thirty-five years of patience, care and discipline — you are the pride of our family.",
+    "Now it is your time to rest, travel, smile and enjoy every moment. You have earned it."
+  ],
+
+  closing: "With gratitude, the Upadhyay family",
+
+  // ---- Text (Hinglish). Change these to switch language. ----
+  t: {
+    occasion: "RETIREMENT CELEBRATION",
+    dear: "Dear", dearDefault: "Guest", warm: "you are warmly invited",
+    admit: "Admit", guestsWord: "guests", guestWord: "guest",
+    service: "years of service",
+    detTitle: "Aapka swagat hai", lDate: "Date", lTime: "Time", lVenue: "Venue",
+    hostedBy: "Hosted by",
+    map: "Open in Maps", cal: "Add to Calendar",
+    cdTitle: "Celebration mein baaki hai", d: "Days", h: "Hours", m: "Mins", s: "Secs",
+    cdDone: "Aaj celebration ka din hai!",
+    jTitle: "The Journey", wTitle: "Wishes & Messages",
+    rsvp: "RSVP on WhatsApp", share: "Share this invite", song: "Our song",
+    copied: "Link copied!", rsvpMsg: "Namaste! I will attend the retirement celebration of"
+  }
+};
+/* ===================== END CONFIG ===================== */
+
+const $ = id => document.getElementById(id), C = CONFIG, T = C.t;
+const q = new URLSearchParams(location.search);
+const guest = (q.get("guest") || "").trim().slice(0, 60) || T.dearDefault;
+const guests = parseInt(q.get("guests"), 10);
+
+// Text content (textContent only — safe against injected guest names)
+$("dear").innerHTML = "";
+const dTxt = document.createTextNode(T.dear + " ");
+const dB = document.createElement("b"); dB.textContent = guest + ",";
+$("dear").append(dTxt, dB, T.warm);
+$("occasion").textContent = T.occasion;
+$("name").textContent = C.name;
+$("role").textContent = C.designation + " · " + C.organisation + " · " + C.years + " " + T.service;
+$("tagline").textContent = "“" + C.tagline + "”";
+if (guests > 0) { $("admit").hidden = false; $("admit").textContent = T.admit + ": " + guests + " " + (guests === 1 ? T.guestWord : T.guestsWord); }
+$("detTitle").textContent = T.detTitle;
+$("host").textContent = T.hostedBy + " " + C.host;
+$("lDate").textContent = T.lDate; $("date").textContent = C.dateText;
+$("lTime").textContent = T.lTime; $("time").textContent = C.timeText;
+$("lVenue").textContent = T.lVenue; $("venue").textContent = C.venue;
+$("mapBtn").textContent = T.map; $("mapBtn").href = C.mapsLink;
+$("calBtn").textContent = T.cal;
+$("cdTitle").textContent = T.cdTitle;
+["d","h","m","s"].forEach(k => $("l"+k).textContent = T[k]);
+$("jTitle").textContent = T.jTitle; $("wTitle").textContent = T.wTitle;
+$("closing").textContent = C.closing;
+$("share").textContent = T.share;
+$("rsvp").textContent = T.rsvp;
+$("rsvp").href = "https://wa.me/" + C.whatsappNumber + "?text=" +
+  encodeURIComponent(T.rsvpMsg + " " + C.name + " – " + guest + (guests > 0 ? " (" + guests + ")" : ""));
+if (C.songLink) { $("song").hidden = false; $("song").textContent = "♪ " + T.song; $("song").href = C.songLink; }
+
+// Built-in illustrations (used when a photo src is empty)
+const svgURI = b => "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">' + b + '</svg>');
+const ART = [
+ // 1: school at sunrise
+ svgURI('<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c869"/><stop offset="1" stop-color="#c0475a"/></linearGradient></defs><rect width="300" height="400" fill="url(#a)"/><circle cx="150" cy="190" r="70" fill="#fff3c4" opacity=".9"/><rect x="60" y="230" width="180" height="110" fill="#5b1426"/><polygon points="50,230 150,170 250,230" fill="#3a0a15"/><rect x="138" y="280" width="24" height="60" fill="#f0d58c"/><rect x="80" y="255" width="26" height="26" fill="#f0d58c"/><rect x="194" y="255" width="26" height="26" fill="#f0d58c"/><rect x="146" y="120" width="2" height="50" fill="#3a0a15"/><polygon points="148,120 176,130 148,140" fill="#ff9933"/><rect y="340" width="300" height="60" fill="#3a0a15"/>'),
+ // 2: chalkboard, books, apple
+ svgURI('<rect width="300" height="400" fill="#f3e2b8"/><rect x="30" y="70" width="240" height="160" rx="8" fill="#2f4a3c" stroke="#b07a3a" stroke-width="10"/><text x="150" y="130" font-family="Georgia,serif" font-size="30" fill="#fff" text-anchor="middle">A B C  1 2 3</text><text x="150" y="180" font-family="Georgia,serif" font-size="22" fill="#f0d58c" text-anchor="middle" font-style="italic">Thank you, Teacher</text><rect x="50" y="300" width="130" height="22" fill="#6b1a2b"/><rect x="60" y="278" width="110" height="22" fill="#d4a84b"/><rect x="55" y="256" width="120" height="22" fill="#3a0a15"/><circle cx="230" cy="296" r="26" fill="#c0392b"/><path d="M230 270 q4 -16 14 -18" stroke="#3a0a15" stroke-width="4" fill="none"/><ellipse cx="246" cy="258" rx="10" ry="5" fill="#2f7a4a"/>'),
+ // 3: celebration — diya, garland, 35
+ svgURI('<defs><radialGradient id="g" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#8a2a3f"/><stop offset="1" stop-color="#2d0610"/></radialGradient></defs><rect width="300" height="400" fill="url(#g)"/><g fill="#f0d58c"><circle cx="40" cy="60" r="3"/><circle cx="250" cy="90" r="2.5"/><circle cx="80" cy="130" r="2"/><circle cx="220" cy="40" r="2"/><circle cx="265" cy="170" r="3"/><circle cx="30" cy="190" r="2.5"/></g><text x="150" y="215" font-family="Georgia,serif" font-size="130" font-weight="700" fill="#d4a84b" text-anchor="middle">35</text><text x="150" y="250" font-family="Georgia,serif" font-size="20" fill="#f0d58c" text-anchor="middle" font-style="italic">years of service</text><path d="M110 320 q40 40 80 0 z" fill="#c0762b"/><path d="M150 318 q-14 -22 0 -42 q14 20 0 42z" fill="#ffd36b"/><path d="M150 312 q-6 -12 0 -22 q6 10 0 22z" fill="#ff8a2a"/><path d="M20 20 q130 60 260 0" stroke="#d4a84b" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>')
+];
+const photoSrc = i => (C.photos[i] && C.photos[i].src) || ART[i % ART.length];
+
+// Hero photo
+const p1 = photoSrc(0);
+if (p1) $("bg").style.backgroundImage = "url('" + p1.replace(/'/g, "%27") + "')";
+
+// Carousel
+C.photos.forEach(p => {
+  const s = document.createElement("div"); s.className = "slide";
+  const ph = document.createElement("div"); ph.className = "ph";
+  ph.style.backgroundImage = "url('" + photoSrc(C.photos.indexOf(p)).replace(/'/g, "%27") + "')";
+  const cap = document.createElement("p"); cap.textContent = p.caption;
+  s.append(ph, cap); $("car").append(s);
+  const dot = document.createElement("i"); $("dots").append(dot);
+});
+const slides = [...$("car").children], dots = [...$("dots").children];
+dots[0] && dots[0].classList.add("on");
+const dotIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { const i = slides.indexOf(e.target); dots.forEach((d, j) => d.classList.toggle("on", i === j)); }
+}), { root: $("car"), threshold: .6 });
+slides.forEach(s => dotIO.observe(s));
+
+// Wishes
+C.wishes.forEach(w => { const b = document.createElement("blockquote"); b.textContent = "“" + w + "”"; $("wishes").append(b); });
+
+// Countdown
+const target = new Date(C.eventISO).getTime();
+function tick() {
+  let diff = target - Date.now();
+  if (diff <= 0) { $("cd").textContent = T.cdDone; $("cd").style.fontFamily = "var(--serif)"; $("cd").style.fontSize = "1.4rem"; return clearInterval(timer); }
+  const s = Math.floor(diff / 1000);
+  $("d").textContent = Math.floor(s / 86400);
+  $("h").textContent = String(Math.floor(s % 86400 / 3600)).padStart(2, "0");
+  $("m").textContent = String(Math.floor(s % 3600 / 60)).padStart(2, "0");
+  $("s").textContent = String(s % 60).padStart(2, "0");
+}
+const timer = setInterval(tick, 1000); tick();
+
+// Add to Calendar (Google Calendar; works on phones & desktop)
+$("calBtn").onclick = () => {
+  const f = t => new Date(t).toISOString().replace(/[-:]|\.\d{3}/g, "");
+  const end = target + C.durationHours * 3600000;
+  const url = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+    "&text=" + encodeURIComponent("Retirement Celebration – " + C.name) +
+    "&dates=" + f(target) + "/" + f(end) +
+    "&location=" + encodeURIComponent(C.venue) +
+    "&details=" + encodeURIComponent("Hosted by " + C.host + ".\nMap: " + C.mapsLink);
+  window.open(url, "_blank", "noopener");
+};
+
+// Share
+function toast(m) { const t = $("toast"); t.textContent = m; t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 2200); }
+$("share").onclick = async () => {
+  const data = { title: "Retirement Celebration – " + C.name, text: C.tagline, url: location.href };
+  try {
+    if (navigator.share) await navigator.share(data);
+    else { await navigator.clipboard.writeText(location.href); toast(T.copied); }
+  } catch (e) {
+    if (e && e.name === "AbortError") return;
+    try { await navigator.clipboard.writeText(location.href); toast(T.copied); } catch (_) { prompt("Copy link:", location.href); }
+  }
+};
+
+// Scroll reveal
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
